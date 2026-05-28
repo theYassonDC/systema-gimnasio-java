@@ -1,0 +1,5 @@
+Manifest-Version: 1.0
+Created-By: JuanCastro
+Main-Class: Main
+X-COMMENT: ProyectoJavaSwing
+
